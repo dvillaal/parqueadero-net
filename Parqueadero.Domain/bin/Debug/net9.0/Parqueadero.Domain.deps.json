@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Parqueadero.Domain/1.0.0": {
+        "runtime": {
+          "Parqueadero.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Parqueadero.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

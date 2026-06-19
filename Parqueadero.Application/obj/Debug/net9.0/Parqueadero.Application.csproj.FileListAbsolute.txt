@@ -1,0 +1,15 @@
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\bin\Debug\net9.0\Parqueadero.Application.deps.json
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\bin\Debug\net9.0\Parqueadero.Application.dll
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\bin\Debug\net9.0\Parqueadero.Application.pdb
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\bin\Debug\net9.0\Parqueadero.Domain.dll
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\bin\Debug\net9.0\Parqueadero.Domain.pdb
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parquead.AAD4D1FD.Up2Date
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.dll
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\refint\Parqueadero.Application.dll
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\Parqueadero.Application.pdb
+C:\Users\USUARIO\Documents\Net\Parqueadero\Parqueadero.Application\obj\Debug\net9.0\ref\Parqueadero.Application.dll
